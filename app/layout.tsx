@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Chargeback Brief',
-  description: 'Turn chargeback evidence into a ready-to-submit brief in under 5 minutes.',
+  title: 'Chargeback Brief — Shopify chargeback response builder',
+  description: 'Turn messy Shopify chargeback evidence into a ready-to-submit rebuttal brief in under 5 minutes. Free browser tool with paid tiers for merchants handling repeat disputes.',
   metadataBase: new URL('https://jadkins333.github.io/chargeback-brief/'),
   openGraph: {
-    title: 'Chargeback Brief',
-    description: 'Turn messy chargeback evidence into a rebuttal brief in under 5 minutes.',
+    title: 'Chargeback Brief — Shopify chargeback response builder',
+    description: 'A fast Shopify chargeback workflow for turning dispute details, evidence, and timelines into a clean rebuttal brief.',
     url: 'https://jadkins333.github.io/chargeback-brief/',
     siteName: 'Chargeback Brief',
     type: 'website',
@@ -16,14 +16,14 @@ export const metadata: Metadata = {
         url: '/og.png',
         width: 1200,
         height: 630,
-        alt: 'Chargeback Brief — rebuttal packets for Shopify merchants'
+        alt: 'Chargeback Brief — Shopify chargeback response builder'
       }
     ]
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Chargeback Brief',
-    description: 'Turn messy chargeback evidence into a rebuttal brief in under 5 minutes.',
+    title: 'Chargeback Brief — Shopify chargeback response builder',
+    description: 'A fast Shopify chargeback workflow for turning dispute details, evidence, and timelines into a clean rebuttal brief.',
     images: ['/og.png']
   }
 };
